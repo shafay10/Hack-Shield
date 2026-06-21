@@ -1,0 +1,242 @@
+[
+  {
+    "id": "hr_001",
+    "department": "HR",
+    "level": "beginner",
+    "title": "Suspicious Job Application Email",
+    "scenario": "You receive an email from someone claiming to be a job applicant. The email has poor grammar and asks for sensitive company information about salary ranges and internal processes before any interview has been scheduled.",
+    "options": [
+      "Respond with the requested information to be helpful.",
+      "Forward the email to your manager for review.",
+      "Delete the email and report it to IT security.",
+      "Reply asking for their resume and references."
+    ],
+    "correct_answer": "Delete the email and report it to IT security.",
+    "explanation": "Legitimate job applicants don't typically ask for sensitive internal information before being interviewed. This is likely a social engineering attempt.",
+    "xp_reward": 30
+  },
+  {
+    "id": "hr_002",
+    "department": "HR",
+    "level": "intermediate",
+    "title": "Compromised Resume Attachment",
+    "scenario": "You receive an email from a job applicant with a resume attachment labeled 'Resume_2024.exe'. The email uses professional language and references a real job posting from your site.",
+    "options": [
+      "Download and open the file to review the applicant's credentials.",
+      "Forward the email to the IT department for scanning.",
+      "Reply asking the applicant to send the file in PDF format.",
+      "Ignore the email if it looks suspicious."
+    ],
+    "correct_answer": "Forward the email to the IT department for scanning.",
+    "explanation": "Executable files (.exe) should never be used for resumes. This is likely malware disguised as a resume. Always involve IT security for suspicious attachments.",
+    "xp_reward": 40
+  },
+  {
+    "id": "hr_003",
+    "department": "HR",
+    "level": "hard",
+    "title": "Fake HR Survey with Credential Harvesting",
+    "scenario": "An email claims to be from the company's internal HR auditing team and invites you to complete a mandatory survey using your employee login credentials. The link redirects to a login page resembling the company portal.",
+    "options": [
+      "Complete the survey quickly to comply with internal audit.",
+      "Check the sender's domain and contact the HR head to verify.",
+      "Forward it to colleagues to ensure you're not the only one receiving it.",
+      "Ignore it since surveys are usually optional."
+    ],
+    "correct_answer": "Check the sender's domain and contact the HR head to verify.",
+    "explanation": "Always verify suspicious requests through a separate communication channel. Legitimate internal surveys are typically announced through official channels first.",
+    "xp_reward": 50
+  },
+  {
+    "id": "marketing_001",
+    "department": "Marketing",
+    "level": "beginner",
+    "title": "Fake Social Media Collaboration",
+    "scenario": "You receive a direct message on LinkedIn from someone claiming to represent a major brand, offering a lucrative partnership. They ask you to click a link to 'verify your company details' on an external website.",
+    "options": [
+      "Click the link immediately to secure the partnership.",
+      "Research the person's profile and company independently.",
+      "Share your company's confidential information right away.",
+      "Forward the message to all your colleagues."
+    ],
+    "correct_answer": "Research the person's profile and company independently.",
+    "explanation": "Always verify the legitimacy of business opportunities independently. Scammers often impersonate well-known brands to gain trust.",
+    "xp_reward": 25
+  },
+  {
+    "id": "marketing_002",
+    "department": "Marketing",
+    "level": "intermediate",
+    "title": "Free Marketing Tool Trial – Credential Request",
+    "scenario": "A popular SEO tool offers a 'free premium upgrade' and asks you to log in using your company email to activate. The landing page looks identical to the real tool's login portal.",
+    "options": [
+      "Enter your work credentials to claim the free trial.",
+      "Open the page in incognito mode before entering credentials.",
+      "Verify the offer on the official website directly.",
+      "Send the login page to a colleague to check it for you."
+    ],
+    "correct_answer": "Verify the offer on the official website directly.",
+    "explanation": "Always navigate to official websites directly rather than clicking links in emails. Phishing sites often look identical to legitimate ones.",
+    "xp_reward": 35
+  },
+  {
+    "id": "marketing_003",
+    "department": "Marketing",
+    "level": "hard",
+    "title": "Malicious Brand Partnership PDF",
+    "scenario": "You receive an enticing email offering a major influencer collaboration. It includes a PDF outlining deliverables and payout details. When opened, the PDF tries to run a macro that downloads a file in the background.",
+    "options": [
+      "Enable macros to view the full proposal.",
+      "Only open the file on your work desktop.",
+      "Report the email to IT and don't open the attachment.",
+      "Open the PDF but disable macros manually."
+    ],
+    "correct_answer": "Report the email to IT and don't open the attachment.",
+    "explanation": "PDFs requesting macro execution are highly suspicious. Legitimate business documents rarely require macros, and this behavior indicates malware.",
+    "xp_reward": 45
+  },
+  {
+    "id": "it_001",
+    "department": "IT",
+    "level": "beginner",
+    "title": "Suspicious Software Download Request",
+    "scenario": "A user calls asking you to help them download and install a 'system optimization tool' they found online. They claim their computer is running slowly and this free tool will fix it.",
+    "options": [
+      "Help them download and install the tool immediately.",
+      "Recommend they use only company-approved software.",
+      "Tell them to install it on their personal device first.",
+      "Ignore the request completely."
+    ],
+    "correct_answer": "Recommend they use only company-approved software.",
+    "explanation": "Unknown software downloads are a major security risk. Always use approved tools and follow company IT policies for software installation.",
+    "xp_reward": 30
+  },
+  {
+    "id": "it_002",
+    "department": "IT",
+    "level": "intermediate",
+    "title": "Phishing Email Masquerading as Internal IT Alert",
+    "scenario": "You get an internal alert from 'IT Support' asking you to change your password due to a security breach. The link redirects to a cloned password reset portal with a minor typo in the domain name.",
+    "options": [
+      "Click the link and change your password immediately.",
+      "Verify the link by comparing it to official portals.",
+      "Ignore it since it seems like spam.",
+      "Forward the email to your personal account for safekeeping."
+    ],
+    "correct_answer": "Verify the link by comparing it to official portals.",
+    "explanation": "Always verify suspicious links by checking the domain carefully. Phishing attempts often use domains with minor typos to fool users.",
+    "xp_reward": 40
+  },
+  {
+    "id": "it_003",
+    "department": "IT",
+    "level": "hard",
+    "title": "Backdoor Script Hidden in Code Contribution",
+    "scenario": "A new contributor submits a pull request to an internal open-source tool with seemingly helpful logging features. On inspection, there's a hidden script initiating a remote connection on execution.",
+    "options": [
+      "Merge the code after testing the logging output.",
+      "Ask the contributor for more clarification before merging.",
+      "Run a static code analysis to inspect hidden scripts.",
+      "Approve and deploy since it's a small change."
+    ],
+    "correct_answer": "Run a static code analysis to inspect hidden scripts.",
+    "explanation": "All code contributions should undergo thorough security review. Hidden scripts that initiate remote connections are clear indicators of malicious intent.",
+    "xp_reward": 60
+  },
+  {
+    "id": "finance_001",
+    "department": "Finance",
+    "level": "beginner",
+    "title": "Urgent Payment Request Email",
+    "scenario": "You receive an email marked 'URGENT' from what appears to be a vendor, requesting immediate payment for an overdue invoice. The email threatens legal action if payment isn't made within 24 hours.",
+    "options": [
+      "Pay immediately to avoid legal issues.",
+      "Check your records for any outstanding invoices from this vendor.",
+      "Forward the email to your manager without reviewing it.",
+      "Reply asking for their bank account details."
+    ],
+    "correct_answer": "Check your records for any outstanding invoices from this vendor.",
+    "explanation": "Always verify payment requests against your internal records. Scammers often use urgency and threats to pressure quick decisions.",
+    "xp_reward": 25
+  },
+  {
+    "id": "finance_002",
+    "department": "Finance",
+    "level": "intermediate",
+    "title": "Invoice from Unknown Vendor",
+    "scenario": "You receive a professional-looking invoice from a vendor not listed in your ERP system, requesting immediate payment for 'overdue services'.",
+    "options": [
+      "Initiate the payment to avoid penalties.",
+      "Verify vendor details against internal vendor records.",
+      "Reply asking for more context on the services.",
+      "Escalate the email to your supervisor without review."
+    ],
+    "correct_answer": "Verify vendor details against internal vendor records.",
+    "explanation": "All vendors should be in your approved vendor database. Unknown vendors requesting payment are often fraudulent.",
+    "xp_reward": 35
+  },
+  {
+    "id": "finance_003",
+    "department": "Finance",
+    "level": "hard",
+    "title": "CEO Fraud Attempt (Business Email Compromise)",
+    "scenario": "You get an urgent request from what appears to be the CEO's email to process a wire transfer for an M&A deal. The email states confidentiality and uses familiar tone and phrases.",
+    "options": [
+      "Transfer the funds to avoid delaying a key deal.",
+      "Reply to confirm the transfer was approved.",
+      "Call the CEO directly using a verified internal number.",
+      "Forward it to the CFO for handling."
+    ],
+    "correct_answer": "Call the CEO directly using a verified internal number.",
+    "explanation": "Business Email Compromise (BEC) attacks often target finance teams. Always verify high-value requests through a separate communication channel.",
+    "xp_reward": 55
+  },
+  {
+    "id": "general_001",
+    "department": "General",
+    "level": "beginner",
+    "title": "Public Wi-Fi Security",
+    "scenario": "You're working from a coffee shop and need to access company files. The coffee shop offers free Wi-Fi that doesn't require a password.",
+    "options": [
+      "Connect directly to the free Wi-Fi and start working.",
+      "Use your mobile hotspot or VPN connection instead.",
+      "Ask other customers if the Wi-Fi is safe to use.",
+      "Only access non-sensitive files on the public network."
+    ],
+    "correct_answer": "Use your mobile hotspot or VPN connection instead.",
+    "explanation": "Public Wi-Fi networks are inherently insecure. Always use a VPN or mobile hotspot when accessing company resources remotely.",
+    "xp_reward": 20
+  },
+  {
+    "id": "general_002",
+    "department": "General",
+    "level": "intermediate",
+    "title": "USB Drive Found in Parking Lot",
+    "scenario": "You find a USB drive in the company parking lot labeled 'Salary Information - Confidential'. Your curiosity is piqued about what might be on it.",
+    "options": [
+      "Plug it into your work computer to see what's on it.",
+      "Take it home and check it on your personal computer.",
+      "Turn it in to IT security without plugging it in anywhere.",
+      "Ask colleagues if anyone lost a USB drive."
+    ],
+    "correct_answer": "Turn it in to IT security without plugging it in anywhere.",
+    "explanation": "USB drops are a common attack vector. Never plug unknown USB devices into any computer as they may contain malware.",
+    "xp_reward": 40
+  },
+  {
+    "id": "general_003",
+    "department": "General",
+    "level": "hard",
+    "title": "Social Engineering Phone Call",
+    "scenario": "Someone calls claiming to be from IT support, saying they need your password to 'update your account security settings'. They know your name, department, and recent projects you've worked on.",
+    "options": [
+      "Provide your password since they seem legitimate.",
+      "Ask them to call back later when you're less busy.",
+      "Hang up and call IT through official channels to verify.",
+      "Give them a fake password to test if they're legitimate."
+    ],
+    "correct_answer": "Hang up and call IT through official channels to verify.",
+    "explanation": "Legitimate IT support will never ask for your password over the phone. Social engineers often research targets to appear credible.",
+    "xp_reward": 50
+  }
+]
